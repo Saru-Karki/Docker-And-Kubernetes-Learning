@@ -1,0 +1,6 @@
+sudo killall wpa_supplicant
+sudo systemctl restart NetworkManager
+
+
+Open Terminal in the current folder:
+Works only when you have thunar as file manage fn + f4
